@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Build outputs
+frontend/.next/
+frontend/out/
+*.pyc
+__pycache__/
+
+# Exploits and solutions - DO NOT COMMIT
+exploit.py
+exploit_optimized.py
+pwn.py
+register_admin.py
+test_changes.py
+fast_exploit.sh
+flag.txt
+WRITEUP.md
+DEPLOYMENT_UPDATE.md
+FIX_PLATFORM.md
+RENDER_DEPLOYMENT.md
+
+# Environment
+.env
+.env.local
+.DS_Store
+*.log
